@@ -1,16 +1,31 @@
-## Hi there 👋
+## 👋 Hi Everyone, I'm Lakmina Rubasinghe.
 
-<!--
-**LakminaRubasinghe/LakminaRubasinghe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 Currently working on :
+    Small web development projects
+    Learning-based AI/ML mini-projects
+    Improving my GitHub profile and portfolio
 
-Here are some ideas to get you started:
+🌱 I’m currently learning : 
+    Artificial Intelligence & Machine Learning
+    React, Node.js, and modern web development
+    Data Structures & Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👯 I’m looking to collaborate on : 
+    Beginner-friendly open-source projects
+    AI/ML learning projects
+    Web development (frontend + backend) projects
+
+🤔 I’m looking for help with : Getting better at ML models and real-world implementation.
+
+💬 Ask me about :
+    Basics of web development
+    Java / Python
+    React, Node.js
+    Anything I’m learning — I’m always happy to share!
+    
+📫 How to reach me : 
+    Email : lakminas2003@gmail.com
+    Linkdin : www.linkedin.com/in/lakmina-rubasinghe 
+
+⚡ Fun fact : I love exploring new tech every day — even small progress makes me excited!
+
